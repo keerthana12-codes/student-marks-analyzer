@@ -50,10 +50,10 @@ python predict.py --study_hours 20 --attendance 95 --previous_marks 82 \
 
 ## What you get
 
-- `outputs/correlation_heatmap.png` — how each feature relates to final marks
-- `outputs/predicted_vs_actual.png` — how well the model predicts on unseen students
-- `outputs/feature_importance.png` — which factors matter most (Random Forest)
-- `models/best_model.joblib` — the trained model, reusable via `predict.py`
+![correlation_heatmap](outputs/correlation_heatmap.png) — how each feature relates to final marks
+![prediction_vs_actual.png](outputs/predicted_vs_actual.png) — how well the model predicts on unseen students
+![feature_importance](outputs/feature_importance.png) — which factors matter most (Random Forest)
+![best_model] (models/best_model.joblib)— the trained model, reusable via `predict.py`
 
 ## Using your own real data instead
 
